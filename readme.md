@@ -1,4 +1,3 @@
-# Git VS Code Lab
-
-This project demonstrates Git operations
-using Visual Studio Code.
+# kmk_demo
+My first git repository
+this is on remote repo
